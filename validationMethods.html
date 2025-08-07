@@ -1,0 +1,18 @@
+<form onsubmit="event.preventDefault()">
+    <label>Username:</label>
+    <input type="text" id="username">
+    <button id="btn" type="submit">Submit</button>
+</form>
+
+<script>
+    let btn = document.getElementById('btn');
+    btn.addEventListener('click', function() {
+        let pattern = /^[a-zA-Z]{2,15}$/;
+        let data = document.getElementById('username').value;
+        if (pattern.test(data)) {
+            alert('Valid data');
+        } else {
+            alert('Invalid data...!');
+        }
+    });
+</script>

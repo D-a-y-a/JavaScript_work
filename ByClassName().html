@@ -1,0 +1,14 @@
+<p class = "para">para 1</p>
+<p class = "para">para 2</p>
+<p class = "para">para 3</p>
+<script>
+    let target = document.getElementsByClassName("para")
+    // if you write query selector in there(.para) it will not consider para 4 
+    console.log(target)
+    let newele = document.createElement('p')
+    //newele.innerHTML = "<span>Hello<span>"
+    newele.textContent = "para 4"
+    newele.className = "para"
+    document.body.appendChild(newele)
+    console.log(newele.length)
+</script>

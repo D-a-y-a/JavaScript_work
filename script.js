@@ -1,0 +1,1 @@
+console.log("Firat Script in js")

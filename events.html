@@ -1,0 +1,10 @@
+<button id = "btn">Click</button>
+<script>
+    let btn = document.getElementById('btn')
+    btn.addEventListener('click',()=>{// click, dbclick, mouseover, mouseout
+        alert('Button clicked..!')
+    })
+    document.addEventListener('keydown', (event) => {
+        console.log('Button clicked:', event.key);
+    });
+</script>

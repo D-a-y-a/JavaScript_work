@@ -1,0 +1,11 @@
+<ul></ul>
+<button id = "btn">add</button>
+<script>
+    let list = document.querySelector('ul')
+    let btn = document.getElementById('btn')
+    btn.addEventListener('click',()=>{
+        let newele = document.createElement('li')
+        newele.textContent = "Item added"
+        list.appendChild(newele)
+    })
+</script>

@@ -1,0 +1,38 @@
+<html>
+    <head>
+        <style>
+            #msg {
+                color: red;
+            }
+        </style>
+    </head>
+    <body>
+        <form onsubmit="validate(event)">
+            <label>Username</label>
+            <input type="text" id="username"><span id="msg">*</span>
+            <br><br>
+            <button type="submit">Submit</button>
+        </form>
+        <script>
+            function validate(event) {
+                event.preventDefault();
+                let data = document.getElementById('username').value;
+                let msg = document.getElementById('msg');
+                
+                if (data === "") {
+                    msg.textContent = 'Username should not be empty';
+                }
+                else if (data.length < 2) {
+                    msg.textContent = 'Minimum length is 2';
+                }
+                else if (data.length > 15) {
+                    msg.textContent = 'Maximum length is 15';
+                }
+                else {
+                    msg.textContent = '✓';
+                    msg.style.color = 'green';
+                }
+            }
+        </script>
+    </body>
+</html>

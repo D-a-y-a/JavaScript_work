@@ -1,0 +1,27 @@
+<form id='m' onsubmit="validate(event)">
+    <label>Username</label>
+    <input type="text" id="username"/>
+
+    <label>Age:</label>
+    <input type="number" id='age'/>
+
+    <button type="submit">Submit</button>
+</form>
+<script>
+    function validate(event){
+        event.preventDefault();
+        let form = document.getElementById('m');
+        let name = form.username.value;
+        let age = form.age.value;
+        alert(name + " " + age);
+
+        if (name === '' || age === ''){
+            alert('All fields must be filled');
+            return;
+        }
+        if (age < 0){
+            alert('Age should be positive');
+            return;
+        }
+    }
+</script>

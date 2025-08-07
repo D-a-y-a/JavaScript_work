@@ -1,0 +1,18 @@
+<h1 id = "heading"></h1>
+<button id = "btn">press</button>
+<script>
+    let toggle = true
+    let btn = document.getElementById("btn")
+    btn.addEventListener("click",()=>{
+        let target = document.getElementById("heading");
+        console.log(target);
+        if (toggle == true){
+        target.textContent = "hello";
+        toggle = false
+        }
+        else{
+            target.textContent = ""
+            toggle = true
+        }
+    })
+</script>
